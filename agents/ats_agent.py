@@ -1,4 +1,4 @@
-from agno.agent import Agentt
+from agno.agent import Agent
 
 from agents.model_factory import get_fallback_models, get_model
 
